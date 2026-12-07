@@ -1,0 +1,58 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: XY Grid
+      Enabled: true
+      Cell Size: 0.1
+      Plane Cell Count: 16
+      Alpha: 0.32
+      Color: 93; 110; 128
+      Reference Frame: <Fixed Frame>
+    - Class: rviz_default_plugins/RobotModel
+      Name: AgileX PiPER-L
+      Description Source: Topic
+      Description Topic:
+        Depth: 1
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /robot_description
+      Enabled: true
+      Visual Enabled: true
+      Collision Enabled: false
+    - Class: rviz_default_plugins/MarkerArray
+      Name: End-effector path
+      Enabled: true
+      Topic:
+        Depth: 1
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /arm_circle/markers
+  Enabled: true
+  Global Options:
+    Background Color: 240; 245; 250
+    Fixed Frame: base_link
+    Frame Rate: 30
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Name: PiPER-L circle
+      Distance: 1.18
+      Pitch: 0.87
+      Yaw: 5.45
+      Target Frame: <Fixed Frame>
+      Focal Point:
+        X: 0.19
+        Y: 0
+        Z: 0.29
+Window Geometry:
+  Width: 1100
+  Height: 760
